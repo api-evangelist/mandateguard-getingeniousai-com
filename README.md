@@ -72,7 +72,7 @@ MandateGuard provides a spending-policy layer for AI agents, enforcing mandates 
 
 Everything profiled for MandateGuard (Ingenious AI) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mandateguard-getingeniousai-com/](https://apis.io/providers/mandateguard-getingeniousai-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (36)
 
 - [MandateGuard (Ingenious AI) C0ce97bcb117f87d1277cc2ee3af47ef.txt API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-c0ce97bcb117f87d1277cc2ee3af47ef-txt-api/) — The C0ce97bcb117f87d1277cc2ee3af47ef.txt API from MandateGuard (Ingenious AI) — 1 operation(s) for c0ce97bcb117f87d1277cc2ee3af47ef.txt.
 - [MandateGuard (Ingenious AI) Contact API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-contact-api/) — The Contact API from MandateGuard (Ingenious AI) — 1 operation(s) for contact.
@@ -91,6 +91,25 @@ Everything profiled for MandateGuard (Ingenious AI) is published on APIs.io rath
 - [MandateGuard (Ingenious AI) Security API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-security-api/) — The Security API from MandateGuard (Ingenious AI) — 1 operation(s) for security.
 - [MandateGuard (Ingenious AI) Sitemap.xml API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-sitemap-xml-api/) — The Sitemap.xml API from MandateGuard (Ingenious AI) — 1 operation(s) for sitemap.xml.
 - [MandateGuard (Ingenious AI) Terms API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-terms-api/) — The Terms API from MandateGuard (Ingenious AI) — 1 operation(s) for terms.
+- [MandateGuard (Ingenious AI) Agents API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-agents-api/) — The Agents API from MandateGuard (Ingenious AI) — 4 operation(s) for agents.
+- [MandateGuard (Ingenious AI) Approvals API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-approvals-api/) — The Approvals API from MandateGuard (Ingenious AI) — 3 operation(s) for approvals.
+- [MandateGuard (Ingenious AI) Authorize API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-authorize-api/) — The Authorize API from MandateGuard (Ingenious AI) — 1 operation(s) for authorize.
+- [MandateGuard (Ingenious AI) Crypto Checkout API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-crypto-checkout-api/) — The Crypto Checkout API from MandateGuard (Ingenious AI) — 1 operation(s) for crypto checkout.
+- [MandateGuard (Ingenious AI) Export API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-export-api/) — The Export API from MandateGuard (Ingenious AI) — 1 operation(s) for export.
+- [MandateGuard (Ingenious AI) Keys API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-keys-api/) — The Keys API from MandateGuard (Ingenious AI) — 2 operation(s) for keys.
+- [MandateGuard (Ingenious AI) License API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-license-api/) — The License API from MandateGuard (Ingenious AI) — 1 operation(s) for license.
+- [MandateGuard (Ingenious AI) Login API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-login-api/) — The Login API from MandateGuard (Ingenious AI) — 1 operation(s) for login.
+- [MandateGuard (Ingenious AI) Paypal Manual Confirm API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-paypal-manual-confirm-api/) — The Paypal Manual Confirm API from MandateGuard (Ingenious AI) — 1 operation(s) for paypal manual confirm.
+- [MandateGuard (Ingenious AI) Paypal Manual Info API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-paypal-manual-info-api/) — The Paypal Manual Info API from MandateGuard (Ingenious AI) — 1 operation(s) for paypal manual info.
+- [MandateGuard (Ingenious AI) Policies API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-policies-api/) — The Policies API from MandateGuard (Ingenious AI) — 1 operation(s) for policies.
+- [MandateGuard (Ingenious AI) Rail Webhook API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-rail-webhook-api/) — The Rail Webhook API from MandateGuard (Ingenious AI) — 1 operation(s) for rail webhook.
+- [MandateGuard (Ingenious AI) Receipts API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-receipts-api/) — The Receipts API from MandateGuard (Ingenious AI) — 1 operation(s) for receipts.
+- [MandateGuard (Ingenious AI) Second Visit API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-second-visit-api/) — The Second Visit API from MandateGuard (Ingenious AI) — 1 operation(s) for second visit.
+- [MandateGuard (Ingenious AI) Spend API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-spend-api/) — The Spend API from MandateGuard (Ingenious AI) — 1 operation(s) for spend.
+- [MandateGuard (Ingenious AI) Usage API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-usage-api/) — The Usage API from MandateGuard (Ingenious AI) — 1 operation(s) for usage.
+- [MandateGuard (Ingenious AI) Vendors API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-vendors-api/) — The Vendors API from MandateGuard (Ingenious AI) — 1 operation(s) for vendors.
+- [MandateGuard (Ingenious AI) Verify Chain API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-verify-chain-api/) — The Verify Chain API from MandateGuard (Ingenious AI) — 1 operation(s) for verify chain.
+- [MandateGuard (Ingenious AI) Workspaces API](https://apis.io/apis/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-workspaces-api/) — The Workspaces API from MandateGuard (Ingenious AI) — 2 operation(s) for workspaces.
 
 ### Published properties
 
@@ -102,16 +121,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [MandateGuard (Ingenious AI) Agentic Access](https://apis.io/agentic-access/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-agentic-access/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Mandateguard Getingeniousai Com Context](https://apis.io/jsonld/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [MandateGuard (Ingenious AI) API Rules](https://apis.io/rules/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [MandateGuard (Ingenious AI) Authentication](https://apis.io/security/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-authentication/)
 - [MandateGuard (Ingenious AI) Domain Security](https://apis.io/security/mandateguard-getingeniousai-com/mandateguard-getingeniousai-com-domain-security/)
 
 #### Plans and pricing (1)
@@ -133,18 +159,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.3** — developing · rubric 0.27.0 · scored 2026-11-17
+**Kin Score 46.9** — developing · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 57.1 |
-| Contract quality | 33.8 |
-| Contract governance | 65.5 |
-| Operational transparency | 10.5 |
-| Developer ergonomics | 9.5 |
-| Access clarity | 73.2 |
+| Discoverability | 67.9 |
+| Contract quality | 43.2 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 59.1 |
 
-**Agent readiness 24.9** — agent-aware
+**Agent readiness 35.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,13 +178,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | unknown |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
-| Auth Clarity | — |
+| Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -171,7 +197,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/mandateguard-getingeniousai-com/](https://apis.io/providers/mandateguard-getingeniousai-com/).
 
